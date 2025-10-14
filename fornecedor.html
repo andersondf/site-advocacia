@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cadastro de Fornecedores</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>Cadastro de Fornecedores</h1>
+        <nav>
+            <ul>
+                <li><a href="index.html">🏠 Início</a></li>
+                <li><a href="fornecedor.html" class="ativo">🏢 Fornecedores</a></li>
+                <li><a href="produto.html">📦 Produtos</a></li>
+                <li><a href="associacao.html">🔗 Associação</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <h2>Cadastro de Fornecedores</h2>
+        <form id="formFornecedor">
+            <label>Nome do Fornecedor:</label>
+            <input type="text" id="nomeFornecedor" required>
+
+            <label>CNPJ:</label>
+            <input type="text" id="cnpjFornecedor" required>
+
+            <label>Telefone:</label>
+            <input type="text" id="telFornecedor" required>
+
+            <button type="submit">Cadastrar</button>
+        </form>
+
+        <h3>Lista de Fornecedores</h3>
+        <ul id="listaFornecedores"></ul>
+    </main>
+
+    <footer>
+        <p>© 2025 - Sistema de Controle de Estoque</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
